@@ -8,6 +8,7 @@ Created with React + Vite
 * Data is stored locally in your browser
 * Simple UI interface
 * Easy to use ..
+* Supports any devices such as Mobile , PC/Laptop.
 
 # Requirements
 * NodeJS - LTS version (Recommended)
