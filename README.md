@@ -1,6 +1,13 @@
+> **Note**: This project is just for illustration purspose ...
+
 # todo-webappx3f0h
 ToDo-List Web application 
 Created with React + Vite
+
+# Features
+* Data is stored locally in your browser
+* Simple UI interface
+* Easy to use ..
 
 # Requirements
 * NodeJS - LTS version (Recommended)
