@@ -4,18 +4,11 @@ Created with React + Vite
 
 # Requirements
 * NodeJS - LTS version (Recommended)
+* pnpm ( pnpm package manager for nodejs) - for better security of node packages (Recommended)
 * Vite
 * React
 * Tailwindcss (optional, if needed)
 
-# Install the following packages using this command below: 
-```
- pnpm install vite react create-vite 
-```
-or 
-```
- npm install vite react create-vite 
-```
 
 
 
