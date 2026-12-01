@@ -2,6 +2,11 @@
 
 Created with React + Vite
 
+# Requirements
+* NodeJS - LTS version (Recommended)
+* Vite
+* React
+
 Install the following packages using this command below: 
 ```
  pnpm install vite react create-vite 
