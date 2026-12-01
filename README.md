@@ -2,7 +2,7 @@
 
 Install the following packages using this command below: 
 
-[ $ pnpm install vite react create-vite ]
+ > $ pnpm install vite react create-vite
 
 
 
