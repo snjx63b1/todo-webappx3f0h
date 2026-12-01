@@ -1,12 +1,15 @@
 # todo-webappx3f0h
 
+Created with React + Vite
+
 Install the following packages using this command below: 
 
- > $ pnpm install vite react create-vite
+''' shell
+ pnpm install vite react create-vite 
+'''
 
 
 
-# Created with React + Vite
 
 
 
