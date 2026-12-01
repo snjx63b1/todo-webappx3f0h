@@ -5,7 +5,7 @@ ToDo-List Web application
 Created with React + Vite
 
 # Features
-* Data is stored locally in your browser
+* Data stored locally on your web browser
 * Simple UI interface
 * Easy to use ..
 * Supports any devices such as Mobile , PC/Laptop.
