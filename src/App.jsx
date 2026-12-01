@@ -24,7 +24,7 @@ function App() {
     </button>
       
     <ul className={`navbar-links ${open ? "open" : " "}`}>
-      <li> <a href=""> <img src=" "/>  About </a> </li>
+      <li> <a href="https://github.com/snjx63b1">  About </a> </li>
       <li> <a href="https://github.com/snjx63b1/todo-webappx3f0h"> github </a> </li>
     </ul>
     </nav>
