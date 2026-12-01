@@ -1,0 +1,66 @@
+:root {
+  --text: black;
+  --text-h: black;
+  --bg: #ffffff;
+  --border: #00000000;
+  --code-bg: #ffffff;
+  --accent: #227988;
+  --accent-bg: rgb(255, 255, 255);
+  --accent-border: rgba(0, 0, 0, 0.5);
+  --sans: sans-serif;
+  --heading: sans-serif;
+  --mono: ui-monospace, monospace;
+
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.18px;
+  color-scheme: light dark;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 5px) {
+    font-size: 16px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: white;
+    --text-h: white;
+    --bg: #141620;
+    --border: #00000000;
+    --code-bg: #1f2028;
+    --accent: #227988;
+    --accent-bg: rgba(0, 0, 0, 0.15);
+    --accent-border: rgba(0, 0, 0, 0.5);
+  }
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --text: black;
+    --text-h: black;
+    --bg: #ffffff;
+    --border: #00000000;
+    --code-bg: #ffffff;
+    --accent: #227988;
+    --accent-bg: rgb(255, 255, 255);
+    --accent-border: rgba(0, 0, 0, 0.5);
+  }
+}
+
+a {
+  color: #94d81b;
+  text-decoration:none;
+}
+
+li {
+  display:flex;
+  gap:24px;
+  list-style: none;
+  margin:0;
+  padding:0;
+}
